@@ -1,0 +1,18 @@
+Video@NAS 1.0 — Release · Build 44
+13. November 2026 · Stephan Stumpf
+
+Das gesamte ZIP in einen neuen Ordner entpacken und VideoAtNAS.xcodeproj öffnen.
+Scheme VideoAtNAS und das Apple TV auswählen. Einmal Product > Clean Build Folder,
+dann Command-R. Team VB36H697U7 ist für alle nativen Targets konfiguriert.
+Vendor vollständig beibehalten. FFmpegKit 6.1.3 wird über Swift Package Manager
+geladen; Xcodes Metal Toolchain installieren, falls angefordert.
+
+Signiertes Release-Archiv auf deinem Mac erstellen:
+    bash Scripts/build-release.sh
+Ergebnis: Build/VideoAtNAS-Build44.xcarchive
+Protokoll: Build/Build44-release.log
+
+Funktionsstand von Build 43; Versionsnummer auf 1.0 gesetzt, Buildnummer 44.
+README.md, Help.html und VALIDATION.md enthalten Funktionen und Prüfstatus.
+Dieses Paket ist ein Xcode-Quellprojekt. Xcode-Kompilierung, Signierung und
+Apple-TV-Tests konnten in der Erstellungsumgebung nicht ausgeführt werden.
