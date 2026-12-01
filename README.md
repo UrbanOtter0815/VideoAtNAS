@@ -10,7 +10,6 @@ Three views: **movie gallery**, **folder browser**, and **movie details**.
 
 [![Video@NAS design previews showing the movie gallery, folder browser, and movie details](Screenshots/ansichten.png)](Screenshots/ansichten.png)
 
-*Design previews from the [Video@NAS website](https://stephan-stumpf.de/video-nas/index.html). Actual app appearance may differ.*
 
 ## Overview
 
