@@ -1,14 +1,14 @@
 # Video@NAS for Apple TV
 
 <p align="center">
-  <img src="https://stephan-stumpf.de/assets/video-nas/brandmark.png" alt="Video@NAS logo featuring a NAS, filmstrip, and play symbol" width="400">
+  <img src="Screenshots/brandmark.png" alt="Video@NAS logo featuring a NAS, filmstrip, and play symbol" width="400">
 </p>
 
 ## App Preview
 
 Three views: **movie gallery**, **folder browser**, and **movie details**.
 
-[![Video@NAS design previews showing the movie gallery, folder browser, and movie details](https://stephan-stumpf.de/assets/video-nas/ansichten.png)](https://stephan-stumpf.de/assets/video-nas/ansichten.png)
+[![Video@NAS design previews showing the movie gallery, folder browser, and movie details](Screenshots/ansichten.png)](Screenshots/ansichten.png)
 
 *Design previews from the [Video@NAS website](https://stephan-stumpf.de/video-nas/index.html). Actual app appearance may differ.*
 
